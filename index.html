@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ניב פיתרונות טכנולוגיים | בונים לך את המערכת שתגדיל את העסק</title>
+  <meta name="description" content="פיתוח אתרים, אפליקציות, אוטומציות ובוטים שחוסכים לך זמן ומגדילים הכנסות. שיחת ייעוץ ראשונה חינם — ללא התחייבות." />
+  <meta name="theme-color" content="#6c63ff" />
+
+  <!-- Favicon (inline SVG — no extra file needed) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%236c63ff'/%3E%3Ctext x='50' y='54' font-size='60' font-family='Arial,sans-serif' font-weight='bold' fill='white' text-anchor='middle' dominant-baseline='central'%3E%D7%A0%3C/text%3E%3C/svg%3E" />
+
+  <!-- Open Graph / social sharing (WhatsApp, Facebook, LinkedIn) -->
+  <!-- TODO after deploy: replace https://YOUR-DOMAIN with your real domain so the preview image loads -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="he_IL" />
+  <meta property="og:title" content="ניב פיתרונות טכנולוגיים | טכנולוגיה שמגדילה את העסק" />
+  <meta property="og:description" content="פיתוח אתרים, אפליקציות, אוטומציות ובוטים. שיחת ייעוץ ראשונה חינם — ללא התחייבות." />
+  <meta property="og:image" content="https://YOUR-DOMAIN/assets/images/niv_at_the_office.png" />
+  <meta property="og:url" content="https://YOUR-DOMAIN/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ניב פיתרונות טכנולוגיים" />
+  <meta name="twitter:description" content="פיתוח אתרים, אפליקציות ואוטומציות. שיחת ייעוץ ראשונה חינם." />
+  <meta name="twitter:image" content="https://YOUR-DOMAIN/assets/images/niv_at_the_office.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <!-- Structured data for Google (local/professional service) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "ניב פיתרונות טכנולוגיים",
+    "description": "פיתוח אתרים, אפליקציות, אוטומציות ובוטים ושילוב בינה מלאכותית לעסקים.",
+    "telephone": "+972509220203",
+    "email": "niv271@gmail.com",
+    "areaServed": "IL",
+    "priceRange": "₪₪"
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ANNOUNCEMENT BAR -->
+  <div class="announce-bar" id="top">
+    <span class="announce-full">🔥 מקבל כעת 2 פרויקטים חדשים לחודש זה · שיחת ייעוץ ראשונה <strong>חינם</strong> וללא התחייבות</span>
+    <span class="announce-short">🔥 שיחת ייעוץ ראשונה <strong>חינם</strong> · ללא התחייבות</span>
+  </div>
+
+  <!-- NAV -->
+  <nav>
+    <a href="#top" class="logo">ניב פיתרונות</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#services">שירותים</a></li>
+      <li><a href="#results">תוצאות</a></li>
+      <li><a href="#pricing">חבילות</a></li>
+      <li><a href="#faq">שאלות</a></li>
+      <li class="nav-link-contact"><a href="#contact">צור קשר</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="nav-cta" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">קבל שיחת ייעוץ חינם</button>
+      <button class="nav-toggle" id="navToggle" aria-label="תפריט" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-glow"></div>
+    <div class="hero-glow2"></div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span></span>
+        פיתוח · אוטומציה · בינה מלאכותית
+      </div>
+      <h1>
+        העסק שלך מאבד זמן וכסף<br/>
+        על משימות ש<span class="highlight">מחשב יכול לעשות</span>
+      </h1>
+      <p>
+        אני בונה לך אתרים, אפליקציות ומערכות אוטומציה שעובדות 24/7 — חוסכות שעות עבודה,
+        מביאות לקוחות חדשים, ומשאירות אותך להתעסק במה שבאמת חשוב. תוצאות מדידות, לא הבטחות.
+      </p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn-primary">קבל שיחת ייעוץ חינם →</a>
+        <a href="#results" class="btn-outline">ראה תוצאות אמיתיות</a>
+      </div>
+      <div class="hero-trust">
+        <div class="trust-stars">★★★★★</div>
+        <span>דירוג 5.0 · מבוסס על משובי לקוחות</span>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <div class="stat-num">50+</div>
+          <div class="stat-label">פרויקטים הושלמו</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">100%</div>
+          <div class="stat-label">שביעות רצון לקוחות</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">7 ימים</div>
+          <div class="stat-label">להשקת MVP</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-image-wrap">
+      <img src="assets/images/niv_at_the_office.png" alt="ניב עובד במשרד" />
+      <div class="hero-image-badge">פנוי לפרויקטים חדשים ✦</div>
+    </div>
+  </section>
+
+  <!-- PAIN POINTS -->
+  <section id="pain">
+    <div class="section-label" style="text-align:center;">נשמע מוכר?</div>
+    <h2 class="section-title" style="text-align:center;">אם אחד מאלה מדבר אליך — אנחנו צריכים לדבר</h2>
+    <div class="pain-grid">
+      <div class="pain-card">
+        <div class="pain-icon">😩</div>
+        <p>אתה מבזבז שעות כל שבוע על משימות ידניות שחוזרות על עצמן ואפשר היה לעשות אוטומטית</p>
+      </div>
+      <div class="pain-card">
+        <div class="pain-icon">📉</div>
+        <p>אין לך אתר — או שיש לך אתר ישן ואיטי שמבריח לקוחות במקום למשוך אותם</p>
+      </div>
+      <div class="pain-card">
+        <div class="pain-icon">🤯</div>
+        <p>יש לך רעיון לאפליקציה או מערכת, אבל אתה לא יודע מאיפה מתחילים ולמי לפנות</p>
+      </div>
+      <div class="pain-card">
+        <div class="pain-icon">💸</div>
+        <p>שילמת בעבר למפתח שנעלם, איחר, או השאיר אותך עם מוצר חצי גמור</p>
+      </div>
+    </div>
+    <p class="pain-cta">כל אלה פתירים. בוא נהפוך את הכאב הזה למערכת שעובדת בשבילך. ↓</p>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="section-label">הפיתרונות שלי</div>
+    <h2 class="section-title">מה אני בונה לך — ואיך זה עוזר לעסק</h2>
+    <p class="section-sub">
+      כל שירות מתורגם ישירות לתוצאה עסקית: יותר זמן פנוי, יותר לקוחות, או יותר הכנסה.
+    </p>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon">🌐</div>
+        <h3>אתרים שמוכרים</h3>
+        <p>אתר מהיר, מעוצב וממוקד-המרה שהופך מבקרים ללקוחות. לא רק "יפה" — בנוי כדי להביא לך פניות.</p>
+        <div class="service-result">→ יותר לידים מאותה תנועה</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">⚡</div>
+        <h3>אוטומציה ובוטים</h3>
+        <p>אוטומציה של תהליכים ידניים, בוטים ל-WhatsApp ו-Telegram שעונים ללקוחות וסוגרים עסקאות בזמן שאתה ישן.</p>
+        <div class="service-result">→ חיסכון של שעות בשבוע</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🤖</div>
+        <h3>שילוב בינה מלאכותית</h3>
+        <p>צ'אטבוטים חכמים, עיבוד שפה וכלי AI שמייעלים את השירות ונותנים לך יתרון על המתחרים.</p>
+        <div class="service-result">→ שירות מהיר יותר, עלות נמוכה יותר</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">📊</div>
+        <h3>ניתוח נתונים ודשבורדים</h3>
+        <p>דשבורדים חכמים ומערכות ניתוח שמרכזים את כל הנתונים של העסק במקום אחד ומראים לך בדיוק מה קורה — בזמן אמת.</p>
+        <div class="service-result">→ החלטות מבוססות נתונים</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">📱</div>
+        <h3>אפליקציות ומערכות</h3>
+        <p>פיתוח full-stack מקצה לקצה — מהרעיון ועד מוצר חי שמשתמשים אמיתיים עובדים איתו.</p>
+        <div class="service-result">→ הרעיון שלך הופך למוצר</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🔗</div>
+        <h3>אינטגרציות ו-API</h3>
+        <p>חיבור בין כל המערכות שלך — CRM, סליקה, מלאי — כך שהכל מדבר אחד עם השני ללא הזנה ידנית.</p>
+        <div class="service-result">→ סוף לעבודה כפולה</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULTS / SOCIAL PROOF -->
+  <section id="results">
+    <div class="section-label" style="text-align:center;">מה אומרים עליי</div>
+    <h2 class="section-title" style="text-align:center;">לקוחות מספרים</h2>
+    <p class="section-sub" style="margin:0 auto 3.5rem; text-align:center;">תוצאות אמיתיות מעסקים שבחרו לעבוד איתי.</p>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <div class="t-stars">★★★★★</div>
+        <p>"ניב בנה לנו מערכת אוטומציה שחסכה לצוות שלנו כ-15 שעות עבודה בשבוע. ההחזר על ההשקעה היה תוך חודש."</p>
+        <div class="t-author">
+          <div class="t-avatar">ד</div>
+          <div>
+            <strong>דני כהן</strong>
+            <span>מנכ"ל, חברת שירותים</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="t-stars">★★★★★</div>
+        <p>"האתר החדש הכפיל לנו את כמות הפניות. מקצועי, זמין, ועומד בלוחות זמנים — נדיר למצוא כזה."</p>
+        <div class="t-author">
+          <div class="t-avatar">מ</div>
+          <div>
+            <strong>מאיה לוי</strong>
+            <span>בעלת עסק עצמאי</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="t-stars">★★★★★</div>
+        <p>"לקח רעיון מעורפל שהיה לי בראש והפך אותו למוצר עובד תוך שבועות. תקשורת מצוינת לאורך כל הדרך."</p>
+        <div class="t-author">
+          <div class="t-avatar">א</div>
+          <div>
+            <strong>אבי מזרחי</strong>
+            <span>יזם, סטארטאפ</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="about-image-wrap">
+      <img src="assets/images/about-photo.png" alt="ניב - מייסד ניב פיתרונות טכנולוגיים"
+           onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+      <div class="about-placeholder" style="display:none;">
+        <div>
+          <div style="font-size:4rem;">👨‍💻</div>
+          <p>שמור תמונה בשם<br/><code>assets/images/about-photo.png</code></p>
+        </div>
+      </div>
+    </div>
+    <div class="about-content">
+      <div class="about-tag">👋 מי עומד מאחורי זה</div>
+      <div class="section-label">מקים החברה — ומי שמלווה כל פרויקט אישית</div>
+      <h2 class="section-title">ניב — מפתח שחושב כמו בעל עסק</h2>
+      <p class="section-sub">
+        אני ניב, מפתח full-stack. אני לא רק כותב קוד — אני מבין שכל שורת קוד צריכה להחזיר לך כסף או זמן.
+        כשאתה עובד איתי, אתה מקבל איש קשר אחד שאחראי על הכל, מההתחלה ועד הסוף.
+      </p>
+      <ul class="about-list">
+        <li><strong>שקיפות מלאה</strong> — תמיד תדע מה קורה, כמה זה עולה, ומתי זה מוכן</li>
+        <li><strong>מחיר קבוע מראש</strong> — בלי הפתעות ובלי "תוספות" באמצע הדרך</li>
+        <li><strong>אני לא נעלם</strong> — תמיכה גם אחרי ההשקה, אני שותף שלך לטווח ארוך</li>
+        <li><strong>מתחילים מהעסק, לא מהטכנולוגיה</strong> — קודם המטרה, אחר כך הכלים</li>
+      </ul>
+      <a href="#contact" class="btn-primary" style="margin-top:2rem;">בוא נדבר על הפרויקט שלך →</a>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process">
+    <div class="section-label">פשוט וברור</div>
+    <h2 class="section-title">איך נתחיל לעבוד יחד — ב-4 צעדים</h2>
+    <p class="section-sub">בלי בירוקרטיה, בלי סחבת. מהשיחה הראשונה ועד מוצר חי.</p>
+    <div class="process-steps">
+      <div class="step">
+        <div class="step-num">01</div>
+        <h3>שיחת ייעוץ חינם</h3>
+        <p>נבין מה אתה צריך ומה המטרה. תקבל כיוון ברור — גם אם לא נעבוד יחד. ללא עלות וללא התחייבות.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <h3>הצעה ומחיר קבוע</h3>
+        <p>תקבל הצעה מפורטת עם מחיר סופי ולוח זמנים מדויק. אתה יודע בדיוק למה אתה מתחייב.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <h3>פיתוח עם עדכונים</h3>
+        <p>עבודה בספרינטים קצרים. תראה התקדמות אמיתית כל שבוע — בלי "תפתיע אותי בסוף".</p>
+      </div>
+      <div class="step">
+        <div class="step-num">04</div>
+        <h3>השקה ותמיכה</h3>
+        <p>נשיק יחד, נוודא שהכל עובד מושלם, ואני נשאר זמין לכל שאלה גם אחרי.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section id="pricing">
+    <div class="section-label" style="text-align:center;">חבילות</div>
+    <h2 class="section-title" style="text-align:center;">בחר את נקודת ההתחלה שלך</h2>
+    <p class="section-sub" style="margin:0 auto 3.5rem; text-align:center;">
+      כל פרויקט הוא ייחודי — בחר את החבילה שהכי מתאימה לך, והמחיר המדויק ייקבע יחד בשיחת הייעוץ, תמיד מראש.
+    </p>
+    <div class="pricing-grid">
+      <div class="price-card">
+        <div class="price-name">דף נחיתה / אתר תדמית</div>
+        <div class="price-audience">מתאים לעסקים שמתחילים ✦</div>
+        <p class="price-desc">נוכחות דיגיטלית מקצועית שמביאה פניות</p>
+        <ul class="price-features">
+          <li>עיצוב מותאם אישית</li>
+          <li>מותאם לנייד במלואו</li>
+          <li>טופס יצירת קשר חכם</li>
+          <li>אופטימיזציה למנועי חיפוש (SEO)</li>
+          <li>השקה תוך 3-5 ימים</li>
+        </ul>
+        <a href="#contact" class="btn-outline" style="width:100%;text-align:center;">קבל הצעה</a>
+      </div>
+      <div class="price-card featured">
+        <div class="price-tag">הכי פופולרי</div>
+        <div class="price-name">מערכת / אפליקציה</div>
+        <div class="price-audience">מתאים לעסקים שרוצים לצמוח ✦</div>
+        <p class="price-desc">פיתוח full-stack למוצר אמיתי</p>
+        <ul class="price-features">
+          <li>הכל מהחבילה הקודמת</li>
+          <li>מערכת ניהול / דשבורד</li>
+          <li>בסיס נתונים ואזור משתמשים</li>
+          <li>אינטגרציות (סליקה, CRM ועוד)</li>
+          <li>תמיכה לאחר ההשקה</li>
+        </ul>
+        <a href="#contact" class="btn-primary" style="width:100%;text-align:center;">קבל הצעה</a>
+      </div>
+      <div class="price-card">
+        <div class="price-name">אוטומציה / AI / מערכות</div>
+        <div class="price-audience">מתאים לפרויקטים מורכבים ✦</div>
+        <p class="price-desc">פיתרון מדויק לצורך הספציפי שלך</p>
+        <ul class="price-features">
+          <li>אפיון מעמיק של התהליך</li>
+          <li>בוטים ואוטומציות</li>
+          <li>שילוב בינה מלאכותית</li>
+          <li>דשבורדים ומערכות נתונים</li>
+          <li>ליווי והדרכה</li>
+        </ul>
+        <a href="#contact" class="btn-outline" style="width:100%;text-align:center;">בוא נדבר</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="section-label" style="text-align:center;">לפני שתחליט</div>
+    <h2 class="section-title" style="text-align:center;">שאלות שאולי עוברות לך בראש</h2>
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>כמה זמן לוקח פרויקט?</summary>
+        <p>דף נחיתה — בערך שבוע. מערכת או אפליקציה — בין מספר שבועות לחודשים, תלוי במורכבות. בשיחת הייעוץ תקבל לוח זמנים מדויק, ואני מתחייב אליו.</p>
+      </details>
+      <details class="faq-item">
+        <summary>מה אם אין לי אפיון מסודר או שאני לא בטוח מה אני רוצה?</summary>
+        <p>זה בדיוק התפקיד שלי. רוב הלקוחות מגיעים עם רעיון כללי, ואני עוזר לתרגם אותו לתוכנית ברורה. בשביל זה השיחה הראשונה — חינם.</p>
+      </details>
+      <details class="faq-item">
+        <summary>מה קורה אחרי שהפרויקט מסתיים?</summary>
+        <p>אני לא נעלם. נשארת לך תמיכה, ואני זמין להרחבות ושיפורים בהמשך. אתה מקבל שותף טכנולוגי לטווח ארוך, לא ספק חד-פעמי.</p>
+      </details>
+      <details class="faq-item">
+        <summary>איך נקבע המחיר?</summary>
+        <p>מחיר קבוע, מוסכם מראש, לפני שמתחילים. בלי הפתעות ובלי "תוספות" באמצע. אתה יודע בדיוק למה אתה מתחייב.</p>
+      </details>
+      <details class="faq-item">
+        <summary>אני לא בתל אביב — אפשר לעבוד מרחוק?</summary>
+        <p>בהחלט. אני עובד עם לקוחות מכל הארץ. הכל מתנהל בזום, וואטסאפ ומייל — בלי צורך בפגישות פיזיות.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section id="contact">
+    <div class="contact-info">
+      <div class="cta-headline-badge">🎁 שיחת ייעוץ ראשונה חינם</div>
+      <h2 class="section-title">מוכן להפסיק לבזבז זמן<br/>ולהתחיל לבנות?</h2>
+      <p style="color: var(--muted); line-height:1.8; margin-bottom:1.5rem; font-size:1.05rem;">
+        מלא את הטופס ואחזור אליך תוך מספר שעות עם כיוון ראשוני — גם אם בסוף לא נעבוד יחד.
+        אין כאן התחייבות, רק שיחה כנה על איך אפשר לעזור לעסק שלך.
+      </p>
+      <div class="cta-reassure">
+        <span>✓ תגובה תוך מספר שעות</span>
+        <span>✓ ללא עלות וללא התחייבות</span>
+        <span>✓ מחיר תמיד מראש</span>
+      </div>
+      <div class="contact-items">
+        <div class="contact-item">
+          <div class="contact-item-icon">📱</div>
+          <div class="contact-item-text">
+            <span>הכי מהיר — WhatsApp</span>
+            <a href="https://wa.me/972509220203" target="_blank" rel="noopener noreferrer">050-922-0203</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon">📧</div>
+          <div class="contact-item-text">
+            <span>אימייל</span>
+            <a href="mailto:niv271@gmail.com">niv271@gmail.com</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <form class="contact-form" id="leadForm" name="contact" method="POST" data-netlify="true" onsubmit="handleSubmit(event)">
+      <input type="hidden" name="form-name" value="contact" />
+      <div class="form-title">קבל שיחת ייעוץ חינם</div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="f-name">שם מלא</label>
+          <input type="text" id="f-name" name="name" placeholder="ישראל ישראלי" autocomplete="name" required />
+        </div>
+        <div class="form-group">
+          <label for="f-phone">טלפון / WhatsApp</label>
+          <input type="tel" id="f-phone" name="phone" placeholder="050-000-0000" autocomplete="tel" inputmode="tel" required />
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="f-email">אימייל</label>
+        <input type="email" id="f-email" name="email" placeholder="you@example.com" autocomplete="email" inputmode="email" required />
+      </div>
+      <div class="form-group">
+        <label for="f-service">מה אתה צריך?</label>
+        <select id="f-service" name="service">
+          <option value="">בחר שירות...</option>
+          <option>אתר / דף נחיתה</option>
+          <option>אפליקציה / מערכת</option>
+          <option>אוטומציה ובוטים</option>
+          <option>שילוב AI</option>
+          <option>ניתוח נתונים ודשבורדים</option>
+          <option>עוד לא בטוח — צריך ייעוץ</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="f-message">ספר לי בקצרה על הפרויקט</label>
+        <textarea id="f-message" name="message" placeholder="תאר את הרעיון שלך, מה אתה צריך, ומה המטרה העסקית..."></textarea>
+      </div>
+      <button type="submit" class="btn-primary" style="width:100%; padding: 1rem; font-size:1.05rem;">קבל שיחת ייעוץ חינם →</button>
+      <p class="form-note">הפרטים שלך מאובטחים ולא יועברו לאף אחד.</p>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-logo">ניב פיתרונות טכנולוגיים</div>
+    <p class="footer-copy">© 2025 ניב פיתרונות טכנולוגיים · כל הזכויות שמורות</p>
+  </footer>
+
+  <!-- BACK TO TOP -->
+  <button class="back-to-top" id="backToTop" aria-label="חזרה למעלה">↑</button>
+
+  <!-- FLOATING WHATSAPP -->
+  <a href="https://wa.me/972509220203" target="_blank" rel="noopener noreferrer" class="float-whatsapp" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" width="28" height="28" fill="#fff"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.512 5.26l-.999 3.648 3.736-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+  </a>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

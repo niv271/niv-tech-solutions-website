@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# Claude Code / local dev config
+.claude/
+
+# Local dev-only files live in ../niv-solutions-private/
+
+# unused leftover images (kept locally, not part of the site)
+assets/images/aaaaaa.png
+assets/images/old-about-photo.png
+assets/images/oold-a-photo.png
